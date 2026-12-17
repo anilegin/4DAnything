@@ -3,3 +3,40 @@ __pycache__/
 *.egg-info/
 checkpoints/
 outputs/
+
+# Include experimental outputs
+!/outputs/
+!/outputs/**
+
+# Python environments
+.venv*/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Model weights
+checkpoints/
+weights/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# Archives and caches
+*.zip
+*.tar.gz
+.cache/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Reconstruction data
+*.ply
+*.npz
+*.npy
+.venv*

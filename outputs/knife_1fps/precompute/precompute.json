@@ -1,0 +1,22 @@
+{
+ "input": "inputs/knife_1fps.mp4",
+ "num_frames": 27,
+ "stride": 1,
+ "size": [
+  480,
+  854
+ ],
+ "masks": {
+  "frame": 13,
+  "score": 0.8291079998016357,
+  "prompt": "knife",
+  "box": [
+   112.85276794433594,
+   409.8348388671875,
+   278.0231628417969,
+   544.2047119140625
+  ],
+  "points": null
+ },
+ "pointmaps": "vggt_omega"
+}

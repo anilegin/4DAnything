@@ -1,0 +1,22 @@
+{
+ "input": "inputs/knife_arm_16f.mp4",
+ "num_frames": 16,
+ "stride": 1,
+ "size": [
+  480,
+  854
+ ],
+ "masks": {
+  "frame": 8,
+  "score": 0.7395604252815247,
+  "prompt": "arm",
+  "box": [
+   225.33740234375,
+   442.771484375,
+   478.1891784667969,
+   770.9030151367188
+  ],
+  "points": null
+ },
+ "pointmaps": "vggt_omega"
+}
